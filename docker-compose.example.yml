@@ -1,0 +1,8 @@
+services:
+  vibes:
+    extends:
+      file: docker-compose.base.yml
+      service: vibes
+    volumes:
+      - ../working-repo:/workspace/output
+      - ../directory-you-want-read-access-to:/workspace/input/directory-you-want-read-access-to:ro

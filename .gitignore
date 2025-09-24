@@ -1,0 +1,11 @@
+.DS_Store
+
+.claude/commandhistory/*
+!.claude/commandhistory/.gitkeep
+.claude/setup/*
+!.claude/setup/.gitkeep
+.claude/workspace/*
+!.claude/workspace/.gitkeep
+.env
+docker-compose.yml
+*.workspace.yml
